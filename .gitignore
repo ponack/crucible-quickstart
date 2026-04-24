@@ -1,0 +1,13 @@
+# Local Terraform/OpenTofu state — Crucible manages state remotely
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# Env / secrets
+*.tfvars
+*.tfvars.json
+.env
